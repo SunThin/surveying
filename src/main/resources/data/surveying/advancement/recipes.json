@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "auto_unlock": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "surveying:probe",
+      "surveying:tripod",
+      "surveying:prism",
+      "surveying:laser_rangefinder",
+      "surveying:angle_ruler",
+      "surveying:total_station",
+      "surveying:survey_workbook"
+    ]
+  }
+}

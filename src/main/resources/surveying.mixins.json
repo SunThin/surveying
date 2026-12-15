@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "package": "sunthin.surveying.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "minVersion": "0.8.5",
+    "client": [
+        "BlockRenderDispatcherMixin",
+        "DebugRendererMixin",
+        "DebugScreenOverlayMixin",
+        "KeyboardHandlerMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

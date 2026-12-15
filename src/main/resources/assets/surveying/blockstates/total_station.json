@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "facing=north": { "model": "surveying:block/total_station", "y": 0 },
+    "facing=east": { "model": "surveying:block/total_station", "y": 90 }
+  }
+}
