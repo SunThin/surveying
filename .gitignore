@@ -39,7 +39,4 @@ run/
 repo/
 !**/src/**/repo/
 
-### Project-specific (隐私/本地内容) ###
 md/
-crash-reports/
-picture/
