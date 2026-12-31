@@ -4,6 +4,8 @@
 
 > A troll-themed functional mod about "surveying" for NeoForge 1.21.
 
+> 仓库仅供公开源码，模组下载和问题反馈请移步 CurseForge。
+
 ## 简介
 
 通过「测量学设置」面板逐项开启功能开关，把"正经测量"玩出各种花样。功能开关分游戏外（全局，建世界时生效）和游戏内（按世界）两套。
