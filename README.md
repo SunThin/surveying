@@ -4,7 +4,7 @@
 
 > A troll-themed functional mod about "surveying" for Forge 1.20.1.
 
-> 本分支是 Forge 1.20.1 移植版；NeoForge 1.21 版本见 `main` 分支。
+> 本分支是 Forge 1.20.1 移植版；NeoForge 1.21 版本见 `neoforge-1.21.1` 分支。
 
 ## 简介
 
