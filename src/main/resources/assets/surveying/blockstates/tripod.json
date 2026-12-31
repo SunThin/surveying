@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "surveying:block/tripod", "y": 0 },
+    "facing=east": { "model": "surveying:block/tripod", "y": 90 },
+    "facing=south": { "model": "surveying:block/tripod", "y": 180 },
+    "facing=west": { "model": "surveying:block/tripod", "y": 270 }
+  }
+}

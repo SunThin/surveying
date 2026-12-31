@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "surveying:tripod",
+    "surveying:prism",
+    "surveying:total_station"
+  ]
+}
